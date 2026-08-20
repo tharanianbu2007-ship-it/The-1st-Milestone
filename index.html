@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Study Planner | Find Your Focus</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Soft background decoration -->
+
+    <div class="ambient-circle circle-one"></div>
+
+    <div class="ambient-circle circle-two"></div>
+
+
+    <div class="container">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="hero">
+
+            <div class="leaf-icon">
+                🌿
+            </div>
+
+            <p class="eyebrow">
+                YOUR QUIET SPACE TO LEARN
+            </p>
+
+            <h1>
+                My Study Planner
+            </h1>
+
+            <p class="hero-text">
+                Slow down. Focus on one thing at a time.
+            </p>
+
+
+            <!-- Student Name -->
+
+            <div class="student-section">
+
+                <label for="studentName">
+                    Your name
+                </label>
+
+                <div class="name-input-row">
+
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Enter your name"
+                    >
+
+                    <button id="saveNameButton">
+                        Save
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <h2 id="welcomeMessage">
+                Welcome, Student 🌱
+            </h2>
+
+        </header>
+
+
+
+        <!-- ================= DAILY PROGRESS ================= -->
+
+        <section class="progress-card">
+
+            <div class="section-label">
+                TODAY
+            </div>
+
+
+            <div class="progress-heading">
+
+                <div>
+
+                    <h2>
+                        Your progress
+                    </h2>
+
+                    <p>
+                        Every small step counts.
+                    </p>
+
+                </div>
+
+
+                <div class="progress-number">
+                    <span id="progressPercentage">
+                        0%
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="progress-bar">
+
+                <div
+                    class="progress"
+                    id="mainProgress"
+                ></div>
+
+            </div>
+
+
+            <p
+                class="progress-message"
+                id="progressMessage"
+            >
+                A peaceful day starts with one task.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= SUBJECTS ================= -->
+
+        <section class="section-block">
+
+            <div class="section-title-row">
+
+                <div>
+
+                    <p class="section-label">
+                        YOUR LEARNING
+                    </p>
+
+                    <h2>
+                        Subjects
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- Add Subject -->
+
+            <div class="add-subject-box">
+
+                <input
+                    type="text"
+                    id="subjectName"
+                    placeholder="e.g. Java, DBMS, Mathematics..."
+                >
+
+                <button id="addSubjectButton">
+                    + Add subject
+                </button>
+
+            </div>
+
+
+            <!-- Subjects -->
+
+            <div
+                class="subjects"
+                id="subjectsContainer"
+            >
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ADD TASK ================= -->
+
+        <section class="section-block task-creator">
+
+            <div>
+
+                <p class="section-label">
+                    PLAN YOUR DAY
+                </p>
+
+                <h2>
+                    Add a study task
+                </h2>
+
+                <p class="small-description">
+                    Give your next study session a clear purpose.
+                </p>
+
+            </div>
+
+
+            <div class="task-form">
+
+
+                <!-- Task Name -->
+
+                <div class="form-group">
+
+                    <label for="taskName">
+                        Task
+                    </label>
+
+                    <input
+                        type="text"
+                        id="taskName"
+                        placeholder="What do you want to complete?"
+                    >
+
+                </div>
+
+
+                <!-- Subject -->
+
+                <div class="form-group">
+
+                    <label for="taskSubject">
+                        Subject
+                    </label>
+
+                    <select id="taskSubject">
+
+                        <option value="">
+                            Choose a subject
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Due Date -->
+
+                <div class="form-group">
+
+                    <label for="taskDate">
+                        Due date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="taskDate"
+                    >
+
+                </div>
+
+
+                <button id="addTaskButton">
+                    Add to my plan →
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= TASKS ================= -->
+
+        <section class="section-block">
+
+            <div class="section-title-row">
+
+                <div>
+
+                    <p class="section-label">
+                        YOUR PLAN
+                    </p>
+
+                    <h2>
+                        Study tasks
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="tasks"
+                id="tasksContainer"
+            >
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PEACE MESSAGE ================= -->
+
+        <section class="peace-card">
+
+            <div class="peace-icon">
+                ☁️
+            </div>
+
+            <div>
+
+                <h3>
+                    Take it one step at a time.
+                </h3>
+
+                <p>
+                    You don't have to finish everything today.
+                    Just keep moving.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer>
+
+            <p>
+             Learn. Focus. Grow.
+            </p>
+            <p>
+                 Devoloped by,
+            </p>
+
+            <strong>
+                TharanidharanAnbukarsu
+            </strong>
+
+        </footer>
+
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1049 @@
+/* ==========================================
+   WARM MINIMAL STUDY PLANNER
+========================================== */
+
+:root {
+
+    --background: #f3eee6;
+
+    --surface: #fffaf2;
+
+    --surface-warm: #f8f0e4;
+
+    --cream-dark: #e5d5c2;
+
+    --brown: #8b6f55;
+
+    --brown-dark: #654d3a;
+
+    --black: #25221f;
+
+    --text: #38332e;
+
+    --muted: #8b8177;
+
+    --border: #e1d6c8;
+
+    --accent: #b58b63;
+
+    --accent-light: #ead9c5;
+
+    --danger: #9b5b4e;
+
+}
+
+
+/* ==========================================
+   GENERAL
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    background:
+        radial-gradient(
+            circle at 15% 10%,
+            rgba(181, 139, 99, 0.12),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(229, 213, 194, 0.45),
+            transparent 28%
+        ),
+
+        var(--background);
+
+    color: var(--text);
+
+    overflow-x: hidden;
+}
+
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.container {
+
+    width: min(92%, 960px);
+
+    margin: 0 auto;
+
+    padding: 45px 0 20px;
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+
+    text-align: center;
+
+    padding: 20px 0 42px;
+}
+
+
+.leaf-icon {
+
+    font-size: 28px;
+
+    margin-bottom: 8px;
+
+    filter: grayscale(1);
+
+    opacity: 0.65;
+}
+
+
+.eyebrow {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--brown);
+
+    margin: 0 0 12px;
+
+    font-weight: bold;
+}
+
+
+h1 {
+
+    font-size: clamp(40px, 6vw, 60px);
+
+    font-weight: 500;
+
+    letter-spacing: -2px;
+
+    margin: 0;
+
+    color: var(--black);
+}
+
+
+.hero-text {
+
+    color: var(--muted);
+
+    font-size: 18px;
+
+    margin: 12px 0 28px;
+}
+
+
+/* ==========================================
+   STUDENT NAME
+========================================== */
+
+.student-section {
+
+    width: min(100%, 520px);
+
+    margin: 0 auto;
+}
+
+
+.student-section label {
+
+    display: block;
+
+    text-align: left;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    color: var(--brown-dark);
+
+    margin-bottom: 7px;
+}
+
+
+.name-input-row {
+
+    display: flex;
+
+    gap: 8px;
+}
+
+
+.student-section input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 13px 16px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    background: var(--surface);
+
+    color: var(--text);
+
+    font-family: Arial, sans-serif;
+
+    outline: none;
+}
+
+
+.student-section input:focus {
+
+    border-color: var(--accent);
+}
+
+
+#saveNameButton {
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: var(--black);
+
+    color: #fffaf2;
+
+    cursor: pointer;
+
+    font-family: Arial, sans-serif;
+
+    transition: 0.2s ease;
+}
+
+
+#saveNameButton:hover {
+
+    background: var(--brown-dark);
+
+}
+
+
+#welcomeMessage {
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+    margin: 22px 0 0;
+
+    color: var(--brown-dark);
+}
+
+
+/* ==========================================
+   COMMON
+========================================== */
+
+.section-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2.5px;
+
+    color: var(--brown);
+
+    margin: 0 0 5px;
+
+    font-weight: bold;
+}
+
+
+h2 {
+
+    font-size: 27px;
+
+    font-weight: 500;
+
+    margin: 0;
+
+    color: var(--black);
+}
+
+
+.section-block {
+
+    margin-top: 45px;
+}
+
+
+.small-description {
+
+    color: var(--muted);
+
+    margin-top: 7px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   PROGRESS
+========================================== */
+
+.progress-card {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 24px;
+
+    padding: 28px 32px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(62, 49, 37, 0.07);
+}
+
+
+.progress-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin: 8px 0 22px;
+}
+
+
+.progress-heading h2 {
+
+    margin-bottom: 5px;
+}
+
+
+.progress-heading p {
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+}
+
+
+.progress-number {
+
+    width: 68px;
+
+    height: 68px;
+
+    border-radius: 50%;
+
+    background: var(--accent-light);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid var(--cream-dark);
+}
+
+
+#progressPercentage {
+
+    font-family: Arial, sans-serif;
+
+    font-weight: bold;
+
+    color: var(--brown-dark);
+}
+
+
+.progress-bar {
+
+    width: 100%;
+
+    height: 9px;
+
+    background: #e7ded2;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.progress {
+
+    width: 0%;
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--brown),
+            var(--accent)
+        );
+
+    border-radius: 20px;
+
+    transition: width 0.4s ease;
+}
+
+
+.progress-message {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    margin: 15px 0 0;
+}
+
+
+/* ==========================================
+   SUBJECTS
+========================================== */
+
+.section-title-row {
+
+    margin-bottom: 18px;
+}
+
+
+.add-subject-box {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+
+.add-subject-box input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 14px 16px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    background: var(--surface);
+
+    font-family: Arial, sans-serif;
+
+    outline: none;
+}
+
+
+.add-subject-box input:focus {
+
+    border-color: var(--accent);
+}
+
+
+#addSubjectButton {
+
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 0 20px;
+
+    background: var(--black);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-family: Arial, sans-serif;
+
+    transition: 0.2s ease;
+}
+
+
+#addSubjectButton:hover {
+
+    background: var(--brown-dark);
+}
+
+
+/* ==========================================
+   SUBJECT CARDS
+========================================== */
+
+.subjects {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 16px;
+}
+
+
+.subject {
+
+    position: relative;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 20px;
+
+    padding: 22px;
+
+    min-height: 120px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.subject:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(62, 49, 37, 0.08);
+}
+
+
+.subject h3 {
+
+    margin: 0 0 13px;
+
+    font-size: 20px;
+
+    font-weight: 500;
+
+    color: var(--black);
+}
+
+
+.subject-progress {
+
+    color: var(--muted);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    margin: 0 0 8px;
+}
+
+
+.subject-progress-bar {
+
+    width: 100%;
+
+    height: 6px;
+
+    background: #e8dfd4;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+
+.subject-progress-fill {
+
+    height: 100%;
+
+    width: 0%;
+
+    background: var(--brown);
+
+    transition: width 0.4s ease;
+}
+
+
+.delete-subject {
+
+    position: absolute;
+
+    top: 14px;
+
+    right: 14px;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    opacity: 0.45;
+
+    padding: 4px;
+}
+
+
+.delete-subject:hover {
+
+    opacity: 1;
+}
+
+
+/* ==========================================
+   TASK CREATOR
+========================================== */
+
+.task-creator {
+
+    background:
+        linear-gradient(
+            135deg,
+            #eee2d3,
+            #faf5ed
+        );
+
+    border: 1px solid var(--border);
+
+    border-radius: 24px;
+
+    padding: 28px;
+}
+
+
+.task-form {
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 1fr 1fr auto;
+
+    gap: 12px;
+
+    align-items: end;
+
+    margin-top: 22px;
+}
+
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.form-group label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    color: var(--brown-dark);
+}
+
+
+.form-group input,
+
+.form-group select {
+
+    padding: 13px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 11px;
+
+    background: var(--surface);
+
+    color: var(--text);
+
+    outline: none;
+}
+
+
+.form-group input:focus,
+
+.form-group select:focus {
+
+    border-color: var(--accent);
+}
+
+
+#addTaskButton {
+
+    padding: 13px 18px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: var(--black);
+
+    color: white;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    font-family: Arial, sans-serif;
+
+    transition: 0.2s ease;
+}
+
+
+#addTaskButton:hover {
+
+    background: var(--brown-dark);
+}
+
+
+/* ==========================================
+   TASKS
+========================================== */
+
+.tasks {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 20px;
+
+    padding: 5px 20px;
+}
+
+
+.task {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 16px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+.task:last-child {
+
+    border-bottom: none;
+}
+
+
+.task input {
+
+    width: 18px;
+
+    height: 18px;
+
+    accent-color: var(--brown);
+
+    cursor: pointer;
+}
+
+
+.task-info {
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.task-name {
+
+    display: block;
+
+    font-size: 16px;
+
+    margin-bottom: 5px;
+
+    color: var(--text);
+}
+
+
+.task-details {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    color: var(--muted);
+}
+
+
+.task-subject {
+
+    color: var(--brown);
+
+    font-weight: bold;
+}
+
+
+.overdue {
+
+    color: var(--danger);
+
+    font-weight: bold;
+}
+
+
+.delete-button {
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    opacity: 0.45;
+
+    font-size: 17px;
+}
+
+
+.delete-button:hover {
+
+    opacity: 1;
+}
+
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state {
+
+    text-align: center;
+
+    padding: 35px 20px;
+
+    color: var(--muted);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   PEACE MESSAGE
+========================================== */
+
+.peace-card {
+
+    margin-top: 45px;
+
+    padding: 24px 28px;
+
+    border-radius: 22px;
+
+    background: var(--accent-light);
+
+    border: 1px solid var(--cream-dark);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.peace-icon {
+
+    font-size: 28px;
+
+    opacity: 0.75;
+}
+
+
+.peace-card h3 {
+
+    margin: 0 0 5px;
+
+    font-size: 19px;
+
+    font-weight: 500;
+
+    color: var(--black);
+}
+
+
+.peace-card p {
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+
+    text-align: center;
+
+    padding: 40px 0 20px;
+
+    color: var(--muted);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+}
+
+
+footer p {
+
+    margin-bottom: 6px;
+}
+
+
+footer strong {
+
+    display: block;
+
+    color: var(--black);
+
+    letter-spacing: 1px;
+
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 800px) {
+
+    .subjects {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .task-form {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    #addTaskButton {
+
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+
+        width: 92%;
+
+        padding-top: 25px;
+    }
+
+
+    .subjects {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .add-subject-box {
+
+        flex-direction: column;
+    }
+
+
+    #addSubjectButton {
+
+        padding: 13px;
+    }
+
+
+    .task-form {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .name-input-row {
+
+        flex-direction: column;
+    }
+
+
+    #saveNameButton {
+
+        padding: 12px;
+    }
+
+
+    .progress-card {
+
+        padding: 22px;
+    }
+
+}
